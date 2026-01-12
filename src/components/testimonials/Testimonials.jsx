@@ -20,7 +20,7 @@ const Testimonials = () => {
         spaceBetween={30}
         centeredSlides={true}
         slideToClickedSlide={true}
-        loop={false} // ⚠️ 3 ta bo‘lgani uchun loop o‘chiriladi
+        loop={false} 
         pagination={{ clickable: true }}
         breakpoints={{
           0: { slidesPerView: 1 },
@@ -36,7 +36,7 @@ const Testimonials = () => {
                 className={`rounded-2xl bg-white p-8 shadow-lg transition-all duration-300 cursor-pointer
                 ${isActive ? "scale-105 opacity-100" : "scale-95 opacity-40"}`}
               >
-                {/* USER */}
+       
                 <div className="flex items-center gap-4 mb-4">
                   <img
                     src={userImg}
@@ -51,7 +51,6 @@ const Testimonials = () => {
                   </div>
                 </div>
 
-                {/* RATING */}
                 <div className="flex gap-1 mb-4">
                   <StarHalfIcon />
                   <StarHalfIcon />
@@ -60,7 +59,6 @@ const Testimonials = () => {
                   <StarHalfIcon />
                 </div>
 
-                {/* TEXT */}
                 <p className="text-sm leading-6 text-[#6b7280]">
                   SEEDRA Spinach Seeds – contains 600 seeds in 2 Packs and
                   professional instructions created by PhD Helga George.
